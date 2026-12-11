@@ -109,13 +109,6 @@
 - Google AI Essentials – Coursera
 - Google Prompting Essentials – Coursera
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivi-15&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivi-15&layout=compact&theme=tokyonight" height="160"/>
-</p>
-
 ## 🤝 Connect With Me
 
 <p>
