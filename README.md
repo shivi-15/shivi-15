@@ -85,7 +85,7 @@
 - Automated bill calculation and discount application.
 - Integrated WhatsApp and SMS bill sharing and bill printing.
 
-- [Live Demo](YOUR_LIVE_PROJECT_URL) | [GitHub](YOUR_CAFE_REPOSITORY_URL)
+- [Live Demo]({https://shivi-15.github.io/smart-cafe-billing-system/) | [GitHub]([YOUR_CAFE_REPOSITORY_URL](https://github.com/shivi-15/smart-cafe-billing-system.git))
 
 ### 2. Student Marks Analysis
 
